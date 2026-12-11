@@ -1,7 +1,6 @@
 # Contador e Analisador de Números — Visualg
 
-**Autor:** Kaiky Yoshio Ono Marins  
-**Categoria:** Lógica de programação · Algoritmos  
+**Categoria:** Lógica de programação · Algoritmos
 **Status:** Exercício introdutório
 
 ## Visão geral
@@ -25,5 +24,3 @@ Algoritmo em Visualg que recebe cinco números e apresenta estatísticas simples
 ## Material
 
 O código original está preservado em [MATERIAL-ORIGINAL.txt](./MATERIAL-ORIGINAL.txt). Abra o arquivo em um ambiente compatível com Visualg para executar e experimentar.
-
-© 2026 Kaiky Yoshio Ono Marins.
